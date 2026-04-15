@@ -63,14 +63,14 @@ Co-founder of [Thingmill](https://thingmill.fr), a small engineering collective.
 ## Education
 
 **M.Eng. Computer Science (apprenticeship) - ENSSAT** *(2023 - 2026)*  
-*Université de Rennes 1 - École Nationale Supérieure des Sciences Appliquées et de Technologie de Lannion*
+*Université de Rennes 1 - École Nationale Supérieure des Sciences Appliquées et de Technologie, Lannion*
 
 - Member of the student association arts bureau, technical lead for internal IT
 - Created and produced ENSSATV, a live student broadcast
 - Built and maintained [enssat.tv](https://enssat.tv) and [bde-enssat.fr](https://bde-enssat.fr)
 
 **BTS SIO SISR - Institut d'Informatique Appliquée** *(2021 - 2023)*  
-*Saint-Berthevin, Laval*
+*Saint-Berthevin*
 
 - Network specialization, apprenticeship at SDIS 53
 
@@ -81,16 +81,15 @@ Co-founder of [Thingmill](https://thingmill.fr), a small engineering collective.
 
 ## Skills
 
-| Domain | Tools & technologies |
-|---|---|
-| Sysadmin | AD, DNS, DHCP, MECM, Exchange, Proxmox |
-| PCB design | Autodesk Eagle, custom component libraries |
-| Languages | French (native), English (fluent) |
-| Acoustics | Frequency response measurement, loudspeaker crossover design |
-| Devops | Git, CI/CD pipelines, Docker |
-| Web | HTML, CSS, Vue.js, Next.js, Fastify, MariaDB |
-| Firewalls | OPNsense, pfSense, SonicOS |
-| Electronics | Oscilloscope analysis, soldering, component-level repair, microcontroller programming (AVR, Arduino) |
-| Development | Python, Java, C, Node.js |
-| Telecom / WAN | SD-WAN, MPLS, Cisco IOS XE, Ekinops OneOSv6, L1/L2/L3 networking, Alcatel / Extreme |
-| 3D modelling | SolidWorks, Fusion 360, SketchUp |
+| Domain        | Tools & technologies                                                                                 |
+|---------------|------------------------------------------------------------------------------------------------------|
+| 3D modelling  | SolidWorks, Fusion 360, SketchUp                                                                     |
+| Acoustics     | Frequency response measurement, loudspeaker crossover design, ANC, amplifier design                  |
+| Development   | Python, Java, C, Node.js                                                                             |
+| Devops        | Git, CI/CD pipelines, Docker                                                                         |
+| Electronics   | Oscilloscope analysis, soldering, component-level repair, microcontroller programming (AVR, Arduino) |
+| PCB design    | Autodesk Eagle, custom component libraries                                                           |
+| Sysadmin      | AD, DNS, DHCP, MECM, Exchange, Proxmox, firewall (OPNsense...)                                       |
+| Telecom / WAN | MPLS, Cisco IOS XE, Ekinops OneOSv6, L1/L2/L3 networking, Alcatel, Extreme, QoS, VoIP                |
+| Web           | HTML, CSS, Vue.js, Next.js, MariaDB, MySQL                                                           |
+| Languages     | French (native), English (fluent)                                                                    |
