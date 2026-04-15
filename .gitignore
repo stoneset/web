@@ -1,2 +1,6 @@
 
 *.db
+themes/researcher/exampleSite/
+public/
+resources/
+.hugo_build.lock

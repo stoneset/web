@@ -1,0 +1,49 @@
+title = "Valentin Derouet"
+baseURL = "https://valentinderouet.fr"
+theme = "researcher"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Valentin Derouet"
+  description = "Telecom & Network Engineer - PCB Design - Hi-Fi / Audio"
+  favicon = "favicon.ico"
+  [params.style]
+    fontFamily = "Inconsolata"
+    fontSize = "14pt"
+    pageWidth = "850px"
+    avatarSize = "120px"
+    colorBlack = "#e8e8e8"
+    colorRed = "#ff6b6b"
+  [[params.socialIcons]]
+    icon = "fas fa-envelope"
+    title = "Email"
+    url = "mailto:hello@valentinderouet.fr"
+  [[params.socialIcons]]
+    icon = "fab fa-github"
+    title = "GitHub"
+    url = "https://github.com/stoneset"
+  [[params.socialIcons]]
+    icon = "fab fa-linkedin"
+    title = "LinkedIn"
+    url = "https://www.linkedin.com/in/valentin-derouet/"
+
+[menu]
+  [[menu.main]]
+    name = "About"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "Projects"
+    url = "/projects"
+    weight = 2
+  [[menu.main]]
+    name = "Links"
+    url = "/links"
+    weight = 3
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact"
+    weight = 4
+
+[markup.goldmark.renderer]
+  unsafe = true

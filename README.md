@@ -1,22 +1,28 @@
-<div align="center">
-  <h1>web</h1>
-  <h3>A website about me !</h3>
-  <p>
-    <a href="https://discord.gg/qN3YSd3"><img src="https://discordapp.com/api/guilds/470378849968979970/embed.png"></a>
-  </p>
-</div>
+# valentinderouet.fr
 
+Personal website — [valentinderouet.fr](https://valentinderouet.fr), updates come archaically.
 
-Welcome to the GitHub repository of the website of Valentin Derouet,
+## Stack
 
-Updates come archaically, this is a very old bootstrap version... but works fine !
+- [Hugo](https://gohugo.io/) — static site generator
+- [hugo-researcher](https://github.com/ojroques/hugo-researcher) — theme by Olivier Roques
 
-## Installation & modification
+## Local development
 
-You will need :
-1. why you do this ?
-2. coffee
-3. vscode
+```bash
+# clone with submodules (theme)
+git clone --recurse-submodules https://github.com/StoneSet/web
 
+# start dev server
+hugo server
+```
 
-Alive [here](https://valentinderouet.fr).
+Site available at `http://localhost:1313`.
+
+## Build
+
+```bash
+hugo build
+```
+
+Output in `public/`, serve with Nginx.
