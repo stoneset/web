@@ -6,20 +6,23 @@ title: "Valentin Derouet"
 
 {{< figure class="avatar" src="/images/me.jpg" alt="Valentin Derouet">}}
 
-Engineering student at ENSSAT (Université de Rennes 1), graduating 2026. Apprentice at Orange Business in Cesson-Sévigné, working on network architectures and CPE hardware integration in a lab of a dozen engineers.
+PhD student at Orange in Lannion, in partnership with IMT Atlantique (CIFRE industrial thesis). My research focuses on monitoring future optical access networks: fiber identification, reflectometry, fiber sensing and network telemetry.
 
-Co-founder of [Thingmill](https://thingmill.fr), a small engineering collective. Self-taught in electronics, PCB design and acoustics. Running my own Proxmox homelab.
+Engineering graduate from ENSSAT (2026), after a three-year apprenticeship at Orange Business on network architectures and CPE hardware, and a research internship at NII Tokyo on speech prediction models.
+
+Co-founder of [Thingmill](https://thingmill.fr), a non-profit engineering collective: electronics, instrumentation and technical software, plus free digital tools for local associations. Self-taught in electronics, PCB design and acoustics.
 
 <a href="https://files.stoneset.fr/stoneset/resume.pdf" target="_blank">Download CV</a>
 
 <div class="tags">
+  <span class="tag">optical access networks</span>
   <span class="tag">metrology</span>
-  <span class="tag">mechanical engineering</span>
-  <span class="tag">cisco/ekinops CPE</span>
-  <span class="tag">eda/cad</span>
+  <span class="tag">signal processing</span>
   <span class="tag">L1/L2/L3 networking</span>
-  <span class="tag">devops</span>
+  <span class="tag">eda/cad</span>
   <span class="tag">acoustics</span>
+  <span class="tag">devops</span>
+  <span class="tag">mechanical engineering</span>
   <span class="tag">3D modelling</span>
   <span class="tag">vintage Hi-Fi</span>
 </div>
@@ -28,19 +31,27 @@ Co-founder of [Thingmill](https://thingmill.fr), a small engineering collective.
 
 ## Experience
 
-**Intern - National Institute of Informatics (NII)** *(April 2026 - August 2026)*  
+**PhD student - Orange / IMT Atlantique** *(December 2026 - present)*  
+*Lannion, France - CIFRE thesis*
+
+- Thesis: *Enhanced Monitoring for Future Optical Access Networks*
+- Monitoring of PON (Passive Optical Network) infrastructures: fiber identification, OTDR (Optical Time-Domain Reflectometry), fiber sensing
+- Cross-analysis of physical-layer measurements and network telemetry to detect events on the fiber plant
+
+**Research intern - National Institute of Informatics (NII)** *(April 2026 - August 2026)*  
 *Tokyo, Japan*
 
 - Research internship in the Sound & Acoustics lab with Prof. [Shoichi Koyama](https://www.sh01.org/)
-- Study of speech prediction models for active noise cancellation in ANC headsets
+- Study of speech prediction models for active noise cancellation (ANC) headsets
 - Evaluating deep learning approaches (SSMs / Mamba) in the STFT domain vs. classical linear prediction, under real-time causality and latency constraints
 
 **Apprentice network engineer - Orange Business** *(2023 - 2026)*  
 *Cesson-Sévigné, France*
 
-- Hardware engineering on CPE equipment (Cisco, Ekinops)
+- Hardware engineering on CPE (Customer Premises Equipment): Cisco, Ekinops
 - R&D on large-scale WAN topology design and performance optimization
 - Lab prototyping and SD-WAN resilience testing across multiple topologies
+- Python test automation tool for CPE, with report generation and GUI
 - Technical documentation and test reports
 
 **Apprentice sysadmin - SDIS 53** *(2021 - 2023)*  
@@ -52,18 +63,22 @@ Co-founder of [Thingmill](https://thingmill.fr), a small engineering collective.
 - Operational maintenance of the 24/7 fire alerting system
 
 **Co-founder - Thingmill** *(2018 - present)*  
-*Engineering collective*  
+*Non-profit engineering collective*  
 
-- Network administration and self-hosted infrastructure
-- Custom PCB design for clients and associations
-- Web projects (back & front), working with local associations at preferential rates
+- Electronics & instrumentation: schematics, PCB layout, prototypes, test and measurement benches
+- Technical software: data acquisition, measurement reports, test automation
+- Free hosted digital tools for local associations, including [PageAssos](https://pagesassos.thingmill.fr/)
+- Self-hosted infrastructure: network, virtualization, monitoring, backups
 
 ---
 
 ## Education
 
+**PhD, Telecommunications - Optical networks - IMT Atlantique** *(2026 - 2029)*  
+*CIFRE thesis with Orange, Lab-STICC*
+
 **M.Eng. Computer Science (apprenticeship) - ENSSAT** *(2023 - 2026)*  
-*Université de Rennes 1 - École Nationale Supérieure des Sciences Appliquées et de Technologie, Lannion*
+*Université de Rennes - École Nationale Supérieure des Sciences Appliquées et de Technologie, Lannion*
 
 - Member of the student association arts bureau, technical lead for internal IT
 - Created and produced ENSSATV, a live student broadcast
@@ -81,15 +96,16 @@ Co-founder of [Thingmill](https://thingmill.fr), a small engineering collective.
 
 ## Skills
 
-| Domain        | Tools & technologies                                                                                 |
-|---------------|------------------------------------------------------------------------------------------------------|
-| 3D modelling  | SolidWorks, Fusion 360, SketchUp                                                                     |
-| Acoustics     | Frequency response measurement, loudspeaker crossover design, ANC, amplifier design                  |
-| Development   | Python, Java, C, Node.js                                                                             |
-| Devops        | Git, CI/CD pipelines, Docker                                                                         |
-| Electronics   | Oscilloscope analysis, soldering, component-level repair, microcontroller programming (AVR, Arduino) |
-| PCB design    | Autodesk Eagle, custom component libraries                                                           |
-| Sysadmin      | AD, DNS, DHCP, MECM, Exchange, Proxmox, firewall (OPNsense...)                                       |
-| Telecom / WAN | MPLS, Cisco IOS XE, Ekinops OneOSv6, L1/L2/L3 networking, Alcatel, Extreme, QoS, VoIP                |
-| Web           | HTML, CSS, Vue.js, Next.js, MariaDB, MySQL                                                           |
-| Languages     | French (native), English (fluent)                                                                    |
+| Domain            | Tools & technologies                                                                                 |
+|-------------------|------------------------------------------------------------------------------------------------------|
+| 3D modelling      | SolidWorks, Fusion 360, SketchUp                                                                     |
+| Acoustics         | Frequency response and T/S measurements, loudspeaker crossover design, ANC, sound recording |
+| Development       | Python, Java, C, Node.js                                                                             |
+| Devops            | Git, CI/CD pipelines, Docker                                                                         |
+| Electronics       | Oscilloscope analysis, soldering, component-level repair, microcontroller programming (AVR, Arduino) |
+| PCB design        | Autodesk Eagle, custom component libraries                                                           |
+| Signal processing | PyTorch, torchaudio, time-series prediction, SSM, linear prediction                                  |
+| Sysadmin          | AD, DNS, DHCP, MECM, Exchange, Proxmox, TrueNAS, OPNsense, Prometheus/Grafana, LDAP                  |
+| Telecom / WAN     | MPLS, SD-WAN, Cisco IOS XE, Ekinops OneOSv6, L1/L2/L3 networking, Alcatel, Extreme, QoS, VoIP        |
+| Web               | HTML, CSS, Vue.js, Next.js, MariaDB, MySQL                                                           |
+| Languages         | French (native), English (C1)                                                        |

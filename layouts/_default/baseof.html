@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Params.lang | default "en" }}">
+    {{- partial "head.html" . -}}
+    {{ if or (.Params.math) (.Site.Params.math) }}
+        {{- partial "math.html" . -}}
+    {{ end }}
+    <body>
+        {{- partial "header.html" . -}}
+        <div id="content">
+        {{- block "main" . }}{{- end }}
+        </div>
+        {{- partial "footer.html" . -}}
+
+        {{/* Override of the theme template: .Site.Data was removed in Hugo v0.156, use hugo.Data */}}
+        {{ if and (not hugo.IsServer) hugo.Data.consent }}
+        {{- partial "consent.html" . -}}
+        {{ end }}
+    </body>
+</html>

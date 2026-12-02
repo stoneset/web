@@ -1,22 +1,21 @@
-<link rel="stylesheet" href="/css/custom.css">
 <head>
     <!-- Primary Meta Tags -->
-    <meta name="keywords" content="Valentin Derouet, network engineer, PCB design, electronics, Hi-Fi, Thingmill, RetroBox, ENSSAT">
+    <meta name="keywords" content="Valentin Derouet, PhD, optical access networks, network engineer, PCB design, electronics, Hi-Fi, Thingmill, DLR-Audio, Orange, IMT Atlantique">
     <meta name="theme-color" content="#111111">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://valentinderouet.fr">
-    <meta property="og:title" content="Valentin Derouet - Telecom & Network Engineer">
-    <meta property="og:description" content="Telecom & network engineer, PCB design, Hi-Fi audio. Apprentice at Orange Business, co-founder of Thingmill.">
+    <meta property="og:title" content="Valentin Derouet - PhD student, optical access networks">
+    <meta property="og:description" content="PhD student at Orange / IMT Atlantique on optical access network monitoring. Electronics, PCB design, Hi-Fi audio. Co-founder of Thingmill.">
     <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://valentinderouet.fr/images/me.jpg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:url" content="https://valentinderouet.fr">
-    <meta name="twitter:title" content="Valentin Derouet - Telecom & Network Engineer">
-    <meta name="twitter:description" content="Telecom & network engineer, PCB design, Hi-Fi audio. Apprentice at Orange Business, co-founder of Thingmill.">
+    <meta name="twitter:title" content="Valentin Derouet - PhD student, optical access networks">
+    <meta name="twitter:description" content="PhD student at Orange / IMT Atlantique on optical access network monitoring. Electronics, PCB design, Hi-Fi audio. Co-founder of Thingmill.">
     <meta name="twitter:image" content="https://valentinderouet.fr/images/me.jpg">
 
 
@@ -33,6 +32,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.3/css/academicons.min.css" integrity="sha512-vaoopdl+FJahyY2ddhsbDj8yDiRuyUYH/vIjF3z+cBg0sKc07NAQmUYli8volCGlW9OwlQyjVsr7Lh6qAManlw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     {{ $style := resources.Get "sass/researcher.scss" | resources.ExecuteAsTemplate "sass/researcher.scss" . | toCSS | minify -}}
     <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+    <link rel="stylesheet" href="/css/custom.css">
     {{ with .Site.Params.favicon -}}
     <link rel="icon" type="image/ico" href="{{ . | absURL }}">
     {{ end -}}
@@ -41,9 +41,6 @@
         {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
     {{ end -}}
 
-    {{- if not hugo.IsServer -}}
-        {{- partial "googleanalytics.html" . -}}
-    {{- end -}}
 
     {{ if .Params.noindex -}}
     <meta name="robots" content="noindex">

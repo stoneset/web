@@ -5,7 +5,8 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Valentin Derouet"
-  description = "Telecom & Network Engineer - PCB Design - Hi-Fi / Audio"
+  description = "PhD student - Optical access networks - Electronics - Hi-Fi / Audio"
+  lang = "en"
   favicon = "favicon.ico"
   [params.style]
     fontFamily = "Inconsolata"
